@@ -1,0 +1,294 @@
+/* GENERAL */
+*{
+    font-family: "Montserrat", sans-serif;
+}
+
+body{
+    background-color: rgb(232, 232, 232);
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-weight: 500;
+}
+
+h2{
+    background-color: rgb(210, 209, 209);
+    width: 275px;
+}
+
+body {
+    overflow-x: hidden;
+}
+/* FINE GENERAL */
+
+/* Navbar */
+nav{
+    background-color: rgb(210, 209, 209); 
+    width: 100%; 
+}
+
+.nav-link{
+    transition: 0.4s;
+}
+
+.nav-link:hover{
+    font-weight: bold;
+    text-decoration: underline;
+    color: chocolate; 
+}
+
+.navbar-brand{
+    font-weight: 600;
+    padding-left: 10px;
+}
+/* FINE Navbar */
+
+
+/* Immagine con scritta centrale */
+.hero{    
+    background-image: url(./media/background1.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 450px;
+}
+
+.scrittacentrale{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.rettangolo{
+    transition: 0.4s;
+}
+
+.rettangolo:hover{
+    font-weight: bold;
+    color: chocolate;
+    
+}
+/* FINE Immagine con scritta centrale */
+
+
+/* 3 box con descrizioni */
+.threeboxes{
+    height: 450px;
+    background-color: rgb(232, 232, 232);
+    align-items: center;
+    overflow-x: hidden;
+} 
+
+.card{
+    width: 300px;
+    height: 250px;
+    transition: box-shadow .5s;
+}
+
+.card:hover {
+    box-shadow: 0 0 45px rgba(0, 0, 0, 0.2);  
+}
+
+.card-subtitle{
+    font-style: italic;
+}
+/* FINE 3 box con descrizioni */
+
+
+
+/* Scritta di separazione */
+.scrittaseparazione{
+    background-color: rgb(232, 232, 232);
+    padding-bottom: 15px;
+    padding-top: 15px;
+    text-align: center;
+    
+}
+/* FINE Scritta di separazione */
+
+
+
+/* Numeri dinamici */
+.numeridinamici{
+    height: 350px;
+    background-color: rgb(232, 232, 232);
+    align-items: center;   
+}
+
+.cardconnumero{
+    width: 200px;
+    color: chocolate;
+}
+
+.dynamicnumber{
+    font-weight: bold;
+    font-size: xx-large;
+    padding-top: 10px;
+}
+
+.description{
+    font-weight: 500;
+}
+/* FINE Numeri dinamici */
+
+
+/* SWIPER */
+.swiper {
+    width: 600px;
+    height: 300px;
+    margin-bottom: 50px;
+}
+
+.swiper-button-prev, .swiper-button-next{
+    color: chocolate;
+    height: 8.5%;
+}
+
+.card-review{
+    height: 250px;
+    width: 250px;
+    font-size: small;
+}
+
+.swiper-slide{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* FINE SWIPER */
+
+/* ACCORDION */
+.accordion{
+    width: 350px;
+}
+
+.accordion-button{
+    color: chocolate;
+    font-weight: 600;
+}
+/* FINE ACCORDION */
+
+/* AREA PER LE CARDS */
+.card-custom{
+    height: 200px;
+    width: 300px;
+    border: 2px solid chocolate;
+    border-radius: 20px;
+    margin-top: 7px;
+    margin-bottom: 7px;
+    margin-left: 10px;
+    margin-right: 10px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    transition: 0.5s;
+}
+
+.card-custom:hover {
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+    color: chocolate;
+    cursor: pointer; 
+}
+/* FINE AREA PER LE CARDS */
+
+/* CHI SIAMO */
+.chisiamo{
+    height: 750px;
+    margin-top: 150px;
+}
+
+.circle{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 3px solid chocolate;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.opener{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 3px solid chocolate;
+    background-color: rgb(232, 232, 232);;
+    position: absolute;
+    z-index: 3;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.moved{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 3px solid chocolate;
+    background-color: rgb(232, 232, 232);
+    position: absolute;
+    z-index: 2;
+    transition: 0.5s;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+.flip-card{
+    height: 400px;
+    width: 200px;
+    border: 3px solid chocolate;
+    border-radius: 20px;
+    margin-top: 10px;
+    
+    background-position: center;
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+/* FINE CHI SIAMO */
+
+/* Footer */
+footer{
+    background-color: rgb(75, 74, 74); 
+    color: white;
+    text-align: center;
+    font-size: small;
+    
+}
+/* FINE Footer */
+
+
+/* MEDIA QUERIES */
+@media only screen and (max-width: 600px) {
+    
+    
+    .threeboxes{
+        height: 800px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+    
+    .scrittaseparazione{
+        padding-top: 50px;
+    }
+    
+    .numeridinamici{
+        height: 950px;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    footer{
+        font-size: x-small;
+    }
+    
+}
+
+.accordionwrapper{
+    display: flex;
+    flex-direction: column;
+}
+/* FINE MEDIA QUERIES */
